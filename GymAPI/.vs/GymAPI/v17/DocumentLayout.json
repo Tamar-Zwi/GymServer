@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24CEC337-AEB2-4594-BFF1-487C41517B54}|GymAPI\\GymAPI.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24CEC337-AEB2-4594-BFF1-487C41517B54}|GymAPI\\GymAPI.csproj|solutionrelative:gymapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|solutionrelative:gymapi.data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948F7F10-1D82-492A-A366-8F369B64D416}|GymAPI.Service\\GymAPI.Service.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948F7F10-1D82-492A-A366-8F369B64D416}|GymAPI.Service\\GymAPI.Service.csproj|solutionrelative:gymapi.service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948F7F10-1D82-492A-A366-8F369B64D416}|GymAPI.Service\\GymAPI.Service.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.service\\registerforlessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948F7F10-1D82-492A-A366-8F369B64D416}|GymAPI.Service\\GymAPI.Service.csproj|solutionrelative:gymapi.service\\registerforlessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{948F7F10-1D82-492A-A366-8F369B64D416}|GymAPI.Service\\GymAPI.Service.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.service\\lessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{948F7F10-1D82-492A-A366-8F369B64D416}|GymAPI.Service\\GymAPI.Service.csproj|solutionrelative:gymapi.service\\lessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|solutionrelative:gymapi.data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.data\\repositories\\registerforlessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|solutionrelative:gymapi.data\\repositories\\registerforlessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.data\\repositories\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D12B24AE-BE36-4BC7-B68D-EF3866A5EB5A}|GymAPI.Data\\GymAPI.Data.csproj|solutionrelative:gymapi.data\\repositories\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.core\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|solutionrelative:gymapi.core\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.core\\services\\iregisterforlessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|solutionrelative:gymapi.core\\services\\iregisterforlessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.core\\services\\ilessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|solutionrelative:gymapi.core\\services\\ilessonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.core\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|solutionrelative:gymapi.core\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.core\\repositories\\iregisterforlessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|solutionrelative:gymapi.core\\repositories\\iregisterforlessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|t:\\group b\\netcore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\gymapi\\gymapi.core\\repositories\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{529BA217-2A8C-4977-80B7-6E763B234F09}|GymAPI.Core\\GymAPI.Core.csproj|solutionrelative:gymapi.core\\repositories\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "GymAPI.Data\\DataContext.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\DataContext.cs",
+              "RelativeToolTip": "GymAPI.Data\\DataContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:09:18.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GymAPI\\Program.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI\\Program.cs",
+              "RelativeToolTip": "GymAPI\\Program.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAASwCIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:28.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Service\\UserService.cs",
+              "RelativeDocumentMoniker": "GymAPI.Service\\UserService.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Service\\UserService.cs",
+              "RelativeToolTip": "GymAPI.Service\\UserService.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:25.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterForLessonService.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Service\\RegisterForLessonService.cs",
+              "RelativeDocumentMoniker": "GymAPI.Service\\RegisterForLessonService.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Service\\RegisterForLessonService.cs",
+              "RelativeToolTip": "GymAPI.Service\\RegisterForLessonService.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:22.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LessonService.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Service\\LessonService.cs",
+              "RelativeDocumentMoniker": "GymAPI.Service\\LessonService.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Service\\LessonService.cs",
+              "RelativeToolTip": "GymAPI.Service\\LessonService.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:18.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "GymAPI.Data\\Repositories\\UserRepository.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "GymAPI.Data\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:16.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterForLessonRepository.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\Repositories\\RegisterForLessonRepository.cs",
+              "RelativeDocumentMoniker": "GymAPI.Data\\Repositories\\RegisterForLessonRepository.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\Repositories\\RegisterForLessonRepository.cs",
+              "RelativeToolTip": "GymAPI.Data\\Repositories\\RegisterForLessonRepository.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:13.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LessonRepository.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\Repositories\\LessonRepository.cs",
+              "RelativeDocumentMoniker": "GymAPI.Data\\Repositories\\LessonRepository.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Data\\Repositories\\LessonRepository.cs",
+              "RelativeToolTip": "GymAPI.Data\\Repositories\\LessonRepository.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:08:08.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "GymAPI.Core\\Services\\IUserService.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Services\\IUserService.cs",
+              "RelativeToolTip": "GymAPI.Core\\Services\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:07:50.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRegisterForLessonService.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Services\\IRegisterForLessonService.cs",
+              "RelativeDocumentMoniker": "GymAPI.Core\\Services\\IRegisterForLessonService.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Services\\IRegisterForLessonService.cs",
+              "RelativeToolTip": "GymAPI.Core\\Services\\IRegisterForLessonService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:07:46.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ILessonService.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Services\\ILessonService.cs",
+              "RelativeDocumentMoniker": "GymAPI.Core\\Services\\ILessonService.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Services\\ILessonService.cs",
+              "RelativeToolTip": "GymAPI.Core\\Services\\ILessonService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:07:41.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "GymAPI.Core\\Repositories\\IUserRepository.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "GymAPI.Core\\Repositories\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:07:37.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRegisterForLessonRepository.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Repositories\\IRegisterForLessonRepository.cs",
+              "RelativeDocumentMoniker": "GymAPI.Core\\Repositories\\IRegisterForLessonRepository.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Repositories\\IRegisterForLessonRepository.cs",
+              "RelativeToolTip": "GymAPI.Core\\Repositories\\IRegisterForLessonRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:07:32.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILessonRepository.cs",
+              "DocumentMoniker": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Repositories\\ILessonRepository.cs",
+              "RelativeDocumentMoniker": "GymAPI.Core\\Repositories\\ILessonRepository.cs",
+              "ToolTip": "T:\\Group B\\NetCore\\\u05E9\u05E0\u05D9 \u05DE\u05D9\u05E9\u05D0\u05DC\u05D9\\\u05D7\u05D3\u05E8 \u05DB\u05D5\u05E9\u05E8\\GymAPI\\GymAPI.Core\\Repositories\\ILessonRepository.cs",
+              "RelativeToolTip": "GymAPI.Core\\Repositories\\ILessonRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:07:20.644Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
